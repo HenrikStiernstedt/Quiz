@@ -1,0 +1,87 @@
+[
+	{
+		"questionNumber": "X",
+		"questionType": "WELCOME",
+		"questionText": "Välkommen till Henkes 0-100 årsquiz om 2026",
+		"correctAnswer": "",
+		"questionScore": "",
+		"questionImage": "2023/welcome2023.png",
+		"questionImageStyle": {
+			"object-fit": "cover"
+		}
+  },
+  {
+    "questionNumber": "1",
+    "questionType": "QUIZ",
+    "questionTime": "30",
+    "questionText": "OS utspelade sig i Milano med omnejd i februari och mars. Hur många guld tog Sverige?",
+    "correctAnswer": "8",
+    "answerType": "0-100",
+    "questionScore": "100"
+  },
+  {
+    "questionNumber": "2",
+    "questionType": "QUIZ",
+    "questionTime": "30",
+    "questionText": "I april firade Sveriges konung Carl XVI Gustav sin 80-årsdag. Vilken dag i april fyller konungen år?",
+    "correctAnswer": "30",
+    "answerType": "0-100",
+    "questionScore": "100"
+  },
+  {
+    "questionNumber": "3",
+    "questionType": "QUIZ",
+    "questionTime": "30",
+    "questionText": "Vilken plats slutade Sverige och Felicia på i Eurovision Song Contest 2026 i Wien? ",
+    "correctAnswer": "20",
+    "answerType": "0-100",
+    "questionScore": "100"
+  },
+  {
+    "questionNumber": "4",
+    "questionType": "QUIZ",
+    "questionTime": "30",
+    "questionText": "NASA skickade en bemannad rymdfarkost till månen, dock utan att landa, under namnet Artemis II. När på 1900-talet skedde den senaste bemmannade rymdfärden till månen?",
+    "correctAnswer": "72",
+    "answerType": "0-100",
+    "questionScore": "100"
+  },
+  {
+    "questionNumber": "5",
+    "questionType": "QUIZ",
+    "questionTime": "30",
+    "questionText": "Fotbolls-VM spelades i USA, Kanada och Mexiko. Hur många mål gjorde Sverige?",
+    "correctAnswer": "7",
+    "answerType": "0-100",
+    "questionScore": "100"
+  },
+  {
+    "questionNumber": "6",
+    "questionType": "QUIZ",
+    "questionTime": "30",
+    "questionText": "Det senaste spelet i Grand Theft Auto-serien släptes efter 13 års väntan den 15:e november. Vilket nummer har spelet i ordningen?",
+    "correctAnswer": "6",
+    "answerType": "0-100",
+    "questionScore": "100",
+    "questionImageStyle": {"object-fit": "cover"}
+  },
+  {
+    "questionNumber": "7",
+    "questionType": "QUIZ",
+    "questionTime": "30",
+    "questionText": "Hur många dagar tog det att bilda regering i Sverige efter valet den 13:e september?",
+    "correctAnswer": "82",
+    "answerType": "0-100",
+    "questionScore": "100",
+    "questionImageStyle": {"object-fit": "contain"}
+  },
+  {
+    "questionNumber": "8",
+    "questionType": "QUIZ",
+    "questionTime": "30",
+    "questionText": "Clint Eastwood är död. Hur gammal blev han?",
+    "correctAnswer": "96",
+    "answerType": "0-100",
+    "questionScore": "100"
+  }
+]
